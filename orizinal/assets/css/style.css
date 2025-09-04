@@ -1,0 +1,98 @@
+@charset "UTF-8";
+@import "https://unpkg.com/ress/dist/ress.min.css";
+
+* {
+    box-sizing: border-box;
+}
+
+body{
+    color: #333;
+}
+
+.inner{
+    width: 1000px;
+    margin: auto;
+}
+
+header{
+    background: url("../img/photo-trimming.jpeg") center/cover no-repeat;
+    color: #333;
+    height: 50vh;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+section{
+    width: 100%;
+    padding: 80px 0;
+}
+section h2{
+    margin-bottom: 1em;
+}
+section p{
+    line-height: 1.8;
+}
+
+section#first {
+  width: 1000px;
+  margin: auto;
+  display: flex;
+  gap: 40px;
+  align-items: center; /* 垂直方向の中央揃え（任意） */
+}
+
+section#first .image-box {
+  width: 400px;
+  height: 400px;
+  flex-shrink: 0; /* 画像が縮まないように */
+  margin-right: 40px; /* テキストとの間に余白 */
+}
+
+section#first .image-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* 枠にぴったり収める */
+}
+
+section#first .inner{
+    width: 500px;
+    margin-right: 0;
+    margin-left: auto;
+}
+
+section#first .inner img {
+  width: 400px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin: 16px 0;
+}
+
+section#first p{
+    margin: 1em 0;
+}
+
+section#second .inner,
+section#third .inner{
+    text-align: center;
+}
+section#second p,
+section#third p{
+    margin-bottom: 3em;
+}
+
+section#second{
+    background: #f4f4f4;
+    padding-bottom: 0;
+}
+section#second .inner{
+    text-align: center;
+}
+
+footer{
+    background: #eee;
+    text-align: center;
+    padding: 20px 0;
+}
